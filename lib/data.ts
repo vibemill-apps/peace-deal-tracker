@@ -105,3 +105,4 @@ export const newsFeed: NewsItem[] = [
     timestamp: "2026-06-11 15:30 UTC",
   },
 ];
+// fix later
