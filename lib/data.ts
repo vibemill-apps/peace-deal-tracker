@@ -106,3 +106,4 @@ export const newsFeed: NewsItem[] = [
   },
 ];
 // fix later
+// good enough
