@@ -15,7 +15,7 @@ export default function Home() {
   const lastNewsUpdate = "2026-06-11 17:15 UTC";
 
   return (
-    <div className="h-screen w-full bg-gray-1050 text-gray-100 flex flex-col overflow-hidden">
+    <div className="h-screen w-full bg-gray-950 text-gray-100 flex flex-col overflow-hidden">
       {/* Minimal header */}
       <header className="flex items-center justify-between px-4 py-2 bg-gray-900 border-b border-gray-800 shrink-0">
         <h1 className="text-lg font-semibold tracking-tight">
